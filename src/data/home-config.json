@@ -1,0 +1,112 @@
+{
+  "bannerSlides": [
+    {
+      "id": "slide-1",
+      "title": "Modern Living Starts Here",
+      "subtitle": "New Collection 2024",
+      "description": "Discover furniture that transforms your space into a sanctuary of style and comfort.",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1920",
+      "mobileImage": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+      "buttonText": "Shop Now",
+      "buttonLink": "/products",
+      "secondaryButtonText": "Learn More",
+      "secondaryButtonLink": "/about",
+      "alignment": "left",
+      "textColor": "light"
+    },
+    {
+      "id": "slide-2",
+      "title": "Scandinavian Simplicity",
+      "subtitle": "Timeless Design",
+      "description": "Clean lines and natural materials for the modern minimalist.",
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1920",
+      "mobileImage": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800",
+      "buttonText": "Explore Collection",
+      "buttonLink": "/products?category=living-room",
+      "alignment": "center",
+      "textColor": "dark"
+    },
+    {
+      "id": "slide-3",
+      "title": "Up to 40% Off",
+      "subtitle": "Season Sale",
+      "description": "Limited time offer on selected items. Don't miss out!",
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1920",
+      "mobileImage": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+      "buttonText": "Shop Sale",
+      "buttonLink": "/products?filter=sale",
+      "alignment": "right",
+      "textColor": "light"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "author": "Jennifer Adams",
+      "role": "Interior Designer",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "content": "The quality of furniture from Furnish is exceptional. Every piece I've ordered has exceeded my expectations. My clients love the modern aesthetic.",
+      "rating": 5
+    },
+    {
+      "id": "test-2",
+      "author": "Michael Chen",
+      "role": "Homeowner",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "content": "We furnished our entire living room with Furnish pieces. The delivery was seamless, and the furniture looks even better in person.",
+      "rating": 5
+    },
+    {
+      "id": "test-3",
+      "author": "Sarah Thompson",
+      "role": "Architect",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "content": "As an architect, I appreciate attention to detail. Furnish delivers on craftsmanship and design. Highly recommended for anyone seeking quality.",
+      "rating": 5
+    },
+    {
+      "id": "test-4",
+      "author": "David Park",
+      "role": "Business Owner",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "content": "Furnished my office space entirely from Furnish. The standing desks are excellent quality and the customer service was outstanding.",
+      "rating": 4
+    }
+  ],
+  "brands": [
+    { "id": "brand-1", "name": "Herman Miller", "logo": "/images/brands/herman-miller.svg" },
+    { "id": "brand-2", "name": "Knoll", "logo": "/images/brands/knoll.svg" },
+    { "id": "brand-3", "name": "Vitra", "logo": "/images/brands/vitra.svg" },
+    { "id": "brand-4", "name": "Fritz Hansen", "logo": "/images/brands/fritz-hansen.svg" },
+    { "id": "brand-5", "name": "B&B Italia", "logo": "/images/brands/bb-italia.svg" },
+    { "id": "brand-6", "name": "Cassina", "logo": "/images/brands/cassina.svg" }
+  ],
+  "collections": [
+    {
+      "id": "col-1",
+      "title": "Living Room",
+      "description": "Create your perfect gathering space",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600",
+      "link": "/products?category=living-room",
+      "productCount": 24
+    },
+    {
+      "id": "col-2",
+      "title": "Bedroom",
+      "description": "Rest in style and comfort",
+      "image": "https://images.unsplash.com/photo-1505693314120-0d443867891c?w=600",
+      "link": "/products?category=bedroom",
+      "productCount": 18
+    },
+    {
+      "id": "col-3",
+      "title": "Office",
+      "description": "Work smarter, work better",
+      "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=600",
+      "link": "/products?category=office",
+      "productCount": 12
+    }
+  ],
+  "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+  "videoPoster": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1920"
+}

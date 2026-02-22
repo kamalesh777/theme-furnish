@@ -1,0 +1,89 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.page {
+  min-height: calc(100vh - 200px);
+  @include flex-center;
+  padding: $spacing-2xl;
+  background-color: $bg-secondary;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: $spacing-2xl;
+  background-color: $bg-primary;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-lg;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: $spacing-xl;
+
+  h1 {
+    @include heading-3;
+    margin-bottom: $spacing-sm;
+  }
+
+  p {
+    color: $text-secondary;
+    margin: 0;
+  }
+}
+
+.form {
+  :global(.rs-form-group) {
+    margin-bottom: $spacing-md;
+  }
+
+  :global(.rs-form-control-label) {
+    font-weight: $font-weight-medium;
+    margin-bottom: $spacing-xs;
+  }
+}
+
+.options {
+  @include flex-between;
+  margin-bottom: $spacing-lg;
+}
+
+.forgotLink {
+  font-size: $font-size-sm;
+  color: $accent-color;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.socialButtons {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+
+  button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-sm;
+  }
+}
+
+.signup {
+  text-align: center;
+  margin-top: $spacing-lg;
+  font-size: $font-size-sm;
+  color: $text-secondary;
+
+  a {
+    color: $accent-color;
+    font-weight: $font-weight-medium;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

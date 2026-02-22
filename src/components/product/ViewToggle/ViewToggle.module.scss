@@ -1,0 +1,33 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.toggle {
+  display: flex;
+  border: 1px solid $border-color;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+}
+
+.btn {
+  @include flex-center;
+  width: 40px;
+  height: 40px;
+  background-color: $bg-primary;
+  border: none;
+  color: $text-secondary;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:not(:last-child) {
+    border-right: 1px solid $border-color;
+  }
+
+  &:hover:not(.active) {
+    background-color: $bg-secondary;
+  }
+
+  &.active {
+    background-color: $primary-color;
+    color: $text-white;
+  }
+}

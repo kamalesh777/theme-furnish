@@ -1,0 +1,57 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.section {
+  @include section-padding;
+}
+
+.header {
+  @include flex-between;
+  margin-bottom: $spacing-2xl;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+}
+
+.title {
+  @include heading-2;
+  margin-bottom: $spacing-xs;
+}
+
+.subtitle {
+  color: $text-secondary;
+  font-size: $font-size-base;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  gap: $spacing-lg;
+
+  &.columns3 {
+    grid-template-columns: 1fr;
+
+    @include sm {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include lg {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &.columns4 {
+    grid-template-columns: 1fr;
+
+    @include sm {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include md {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include lg {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+}

@@ -1,0 +1,106 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  background-color: $bg-secondary;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: $spacing-2xl;
+}
+
+.title {
+  @include heading-2;
+  margin-bottom: $spacing-sm;
+}
+
+.subtitle {
+  color: $text-secondary;
+  font-size: $font-size-lg;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-md;
+
+  @include sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @include lg {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.card {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  overflow: hidden;
+  border-radius: $border-radius-md;
+  aspect-ratio: 1;
+
+  @include lg {
+    aspect-ratio: auto;
+    height: 300px;
+  }
+
+  &:hover {
+    .imageWrapper img {
+      transform: scale(1.05);
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.5);
+    }
+  }
+}
+
+.imageWrapper {
+  position: absolute;
+  inset: 0;
+
+  img {
+    object-fit: cover;
+    transition: transform $transition-slow;
+  }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  transition: background $transition-normal;
+}
+
+.content {
+  position: absolute;
+  inset: 0;
+  @include flex-center;
+  flex-direction: column;
+  text-align: center;
+  color: $text-white;
+  padding: $spacing-md;
+}
+
+.categoryName {
+  font-family: $font-family-heading;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-xs;
+  color: $text-white;
+}
+
+.productCount {
+  font-size: $font-size-sm;
+  opacity: 0.9;
+}

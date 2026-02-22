@@ -1,0 +1,51 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.page {
+  @include section-padding;
+}
+
+.header {
+  margin-bottom: $spacing-xl;
+
+  h1 {
+    @include heading-2;
+    margin-bottom: $spacing-xs;
+  }
+}
+
+.results {
+  color: $text-secondary;
+  margin: 0;
+}
+
+.toolbar {
+  @include flex-between;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+  margin-bottom: $spacing-xl;
+  padding-bottom: $spacing-lg;
+  border-bottom: 1px solid $border-light;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+}
+
+.loading {
+  min-height: 400px;
+}
+
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: $spacing-lg;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: $spacing-2xl;
+}

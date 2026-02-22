@@ -1,0 +1,56 @@
+@use '@/styles/variables' as *;
+
+.sliderWrapper {
+  position: relative;
+}
+
+.slider {
+  width: 100%;
+
+  :global(.swiper-button-prev),
+  :global(.swiper-button-next) {
+    width: 44px;
+    height: 44px;
+    background-color: $bg-primary;
+    border-radius: $border-radius-full;
+    box-shadow: $shadow-md;
+    color: $primary-color;
+    transition: all $transition-fast;
+
+    &::after {
+      font-size: 1rem;
+      font-weight: bold;
+    }
+
+    &:hover {
+      background-color: $primary-color;
+      color: $text-white;
+    }
+  }
+
+  :global(.swiper-button-prev) {
+    left: 1rem;
+  }
+
+  :global(.swiper-button-next) {
+    right: 1rem;
+  }
+
+  :global(.swiper-pagination) {
+    bottom: 1rem;
+  }
+
+  :global(.swiper-pagination-bullet) {
+    width: 10px;
+    height: 10px;
+    background-color: $text-light;
+    opacity: 1;
+    transition: all $transition-fast;
+
+    &:global(.swiper-pagination-bullet-active) {
+      background-color: $primary-color;
+      width: 24px;
+      border-radius: $border-radius-full;
+    }
+  }
+}

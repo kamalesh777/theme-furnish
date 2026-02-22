@@ -1,0 +1,183 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.footer {
+  background-color: $bg-secondary;
+}
+
+.mainFooter {
+  padding: $spacing-3xl 0;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-2xl;
+
+  @include md {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include lg {
+    grid-template-columns: 2fr repeat(4, 1fr) 1.5fr;
+    gap: $spacing-xl;
+  }
+}
+
+.brandColumn {
+  @include lg {
+    grid-column: span 1;
+  }
+}
+
+.logo {
+  display: inline-block;
+  font-family: $font-family-heading;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $primary-color;
+  text-decoration: none;
+  margin-bottom: $spacing-md;
+}
+
+.description {
+  color: $text-secondary;
+  font-size: $font-size-sm;
+  line-height: $line-height-relaxed;
+  margin-bottom: $spacing-lg;
+}
+
+.socialLinks {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.socialLink {
+  @include flex-center;
+  width: 40px;
+  height: 40px;
+  border-radius: $border-radius-full;
+  background-color: $bg-primary;
+  color: $primary-color;
+  transition: all $transition-fast;
+
+  &:hover {
+    background-color: $primary-color;
+    color: $text-white;
+  }
+}
+
+.linkColumn {
+  @include md {
+    &:nth-child(3),
+    &:nth-child(4) {
+      grid-column: span 1;
+    }
+  }
+}
+
+.columnTitle {
+  font-family: $font-family-base;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $primary-color;
+  margin-bottom: $spacing-lg;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.footerLink {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  text-decoration: none;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $accent-color;
+  }
+}
+
+.newsletterColumn {
+  @include md {
+    grid-column: span 2;
+  }
+
+  @include lg {
+    grid-column: span 1;
+  }
+}
+
+.newsletterText {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  margin-bottom: $spacing-md;
+}
+
+.newsletterForm {
+  :global(.rs-input-group) {
+    border-color: $border-color;
+    border-radius: $border-radius-md;
+    overflow: hidden;
+
+    &:focus-within {
+      border-color: $accent-color;
+    }
+  }
+
+  :global(.rs-input) {
+    padding: $spacing-sm $spacing-md;
+  }
+
+  :global(.rs-input-group-btn) {
+    background-color: $primary-color;
+    color: $text-white;
+    padding: 0 $spacing-md;
+
+    &:hover {
+      background-color: darken($primary-color, 10%);
+    }
+  }
+}
+
+.bottomFooter {
+  border-top: 1px solid $border-color;
+  padding: $spacing-lg 0;
+}
+
+.bottomContent {
+  @include flex-between;
+  flex-direction: column;
+  gap: $spacing-md;
+
+  @include md {
+    flex-direction: row;
+  }
+}
+
+.copyright {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  margin: 0;
+}
+
+.paymentMethods {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.paymentIcon {
+  @include flex-center;
+  padding: $spacing-xs $spacing-sm;
+  background-color: $bg-primary;
+  border: 1px solid $border-color;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $text-secondary;
+}

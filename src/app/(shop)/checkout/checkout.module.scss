@@ -1,0 +1,209 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.page {
+  @include section-padding;
+}
+
+.title {
+  @include heading-2;
+  margin-bottom: $spacing-lg;
+}
+
+.steps {
+  margin-bottom: $spacing-2xl;
+}
+
+.emptyCart {
+  text-align: center;
+  padding: $spacing-3xl 0;
+
+  h2 {
+    @include heading-3;
+    margin-bottom: $spacing-sm;
+  }
+
+  p {
+    color: $text-secondary;
+    margin-bottom: $spacing-xl;
+  }
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-2xl;
+
+  @include lg {
+    grid-template-columns: 1fr 400px;
+  }
+}
+
+.formSection {
+  // Takes natural width
+}
+
+.stepContent {
+  h2 {
+    @include heading-3;
+    margin-bottom: $spacing-lg;
+  }
+
+  :global(.rs-form-group) {
+    margin-bottom: $spacing-md;
+  }
+
+  :global(.rs-form-control-label) {
+    font-weight: $font-weight-medium;
+    margin-bottom: $spacing-xs;
+  }
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-md;
+
+  @include md {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  &:has(:nth-child(3)) {
+    @include md {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+.buttonGroup {
+  display: flex;
+  gap: $spacing-md;
+  margin-top: $spacing-lg;
+}
+
+.summarySection {
+  @include card;
+  padding: $spacing-xl;
+  align-self: start;
+  position: sticky;
+  top: 120px;
+
+  h3 {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-lg;
+    padding-bottom: $spacing-md;
+    border-bottom: 1px solid $border-light;
+  }
+}
+
+.orderItems {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin-bottom: $spacing-lg;
+  padding-bottom: $spacing-lg;
+  border-bottom: 1px solid $border-light;
+}
+
+.orderItem {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+.orderItemImage {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+  background-color: $bg-secondary;
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.quantity {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  @include flex-center;
+  width: 22px;
+  height: 22px;
+  background-color: $primary-color;
+  color: $text-white;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  border-radius: $border-radius-full;
+}
+
+.orderItemInfo {
+  flex: 1;
+}
+
+.orderItemName {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-primary;
+}
+
+.orderItemPrice {
+  font-weight: $font-weight-semibold;
+  color: $text-primary;
+}
+
+.summaryTotals {
+  // Contains summary rows
+}
+
+.summaryRow {
+  @include flex-between;
+  margin-bottom: $spacing-sm;
+  font-size: $font-size-base;
+  color: $text-secondary;
+
+  &.total {
+    margin-top: $spacing-md;
+    padding-top: $spacing-md;
+    border-top: 1px solid $border-light;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+    color: $text-primary;
+  }
+}
+
+.success {
+  text-align: center;
+  padding: $spacing-3xl 0;
+  max-width: 500px;
+  margin: 0 auto;
+
+  svg {
+    margin-bottom: $spacing-lg;
+  }
+
+  h1 {
+    @include heading-2;
+    margin-bottom: $spacing-md;
+    color: $success-color;
+  }
+
+  p {
+    color: $text-secondary;
+    margin-bottom: $spacing-sm;
+  }
+}
+
+.orderId {
+  font-weight: $font-weight-semibold;
+  color: $text-primary;
+  font-size: $font-size-lg;
+  margin: $spacing-lg 0;
+}
+
+.successActions {
+  margin-top: $spacing-xl;
+}

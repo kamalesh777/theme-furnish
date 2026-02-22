@@ -1,0 +1,23 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.errorPage {
+  min-height: 60vh;
+  @include flex-center;
+  padding: $spacing-3xl 0;
+}
+
+.content {
+  text-align: center;
+  max-width: 500px;
+
+  h1 {
+    @include heading-2;
+    margin-bottom: $spacing-md;
+  }
+
+  p {
+    color: $text-secondary;
+    margin-bottom: $spacing-xl;
+  }
+}

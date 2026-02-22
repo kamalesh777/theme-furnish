@@ -1,0 +1,89 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.section {
+  @include section-padding;
+
+  &.default {
+    background-color: $bg-secondary;
+  }
+
+  &.dark {
+    background-color: $bg-dark;
+
+    .title,
+    .subtitle {
+      color: $text-white;
+    }
+
+    .privacy {
+      color: rgba($text-white, 0.7);
+    }
+  }
+
+  &.minimal {
+    background-color: transparent;
+    border-top: 1px solid $border-light;
+    border-bottom: 1px solid $border-light;
+  }
+}
+
+.content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  @include heading-2;
+  margin-bottom: $spacing-sm;
+}
+
+.subtitle {
+  font-size: $font-size-lg;
+  color: $text-secondary;
+  margin-bottom: $spacing-xl;
+}
+
+.form {
+  margin-bottom: $spacing-md;
+}
+
+.inputGroup {
+  max-width: 480px;
+  margin: 0 auto;
+
+  :global(.rs-input-group) {
+    border-radius: $border-radius-md;
+    overflow: hidden;
+    border-color: $border-color;
+
+    &:focus-within {
+      border-color: $accent-color;
+    }
+  }
+
+  :global(.rs-input) {
+    padding: $spacing-md $spacing-lg;
+    font-size: $font-size-base;
+  }
+
+  :global(.rs-input-group-btn) {
+    background-color: $primary-color;
+    color: $text-white;
+    padding: 0 $spacing-xl;
+    font-weight: $font-weight-medium;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+
+    &:hover {
+      background-color: darken($primary-color, 10%);
+    }
+  }
+}
+
+.privacy {
+  font-size: $font-size-sm;
+  color: $text-light;
+  margin: 0;
+}

@@ -1,0 +1,36 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.breadcrumbWrapper {
+  background-color: $bg-secondary;
+  padding: $spacing-md 0;
+}
+
+.breadcrumb {
+  margin: 0;
+
+  :global(.rs-breadcrumb-item) {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+
+    a {
+      color: $text-secondary;
+      text-decoration: none;
+      transition: color $transition-fast;
+
+      &:hover {
+        color: $accent-color;
+      }
+    }
+
+    &:global(.rs-breadcrumb-item-active) {
+      color: $primary-color;
+      font-weight: $font-weight-medium;
+    }
+  }
+
+  :global(.rs-breadcrumb-separator) {
+    color: $text-light;
+    margin: 0 $spacing-xs;
+  }
+}

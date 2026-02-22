@@ -1,0 +1,67 @@
+@use '@/styles/variables' as *;
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    $bg-secondary 25%,
+    lighten($bg-secondary, 3%) 50%,
+    $bg-secondary 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.productCard {
+  background-color: $bg-primary;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+}
+
+.productImage {
+  border-radius: 0;
+}
+
+.productContent {
+  padding: $spacing-md;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.category {
+  margin-bottom: $spacing-xs;
+}
+
+.price {
+  margin-top: $spacing-sm;
+}
+
+.blogCard {
+  background-color: $bg-primary;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+}
+
+.blogImage {
+  border-radius: 0;
+}
+
+.blogContent {
+  padding: $spacing-md;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.blogMeta {
+  margin-bottom: $spacing-xs;
+}

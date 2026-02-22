@@ -1,0 +1,111 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.page {
+  @include section-padding;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: $spacing-2xl;
+
+  h1 {
+    @include heading-1;
+    margin-bottom: $spacing-sm;
+  }
+
+  p {
+    font-size: $font-size-lg;
+    color: $text-secondary;
+    margin: 0;
+  }
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-2xl;
+  margin-bottom: $spacing-2xl;
+
+  @include lg {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.formSection {
+  h2 {
+    @include heading-3;
+    margin-bottom: $spacing-lg;
+  }
+}
+
+.form {
+  :global(.rs-form-group) {
+    margin-bottom: $spacing-md;
+  }
+
+  :global(.rs-form-control-label) {
+    font-weight: $font-weight-medium;
+    margin-bottom: $spacing-xs;
+  }
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-md;
+
+  @include md {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.infoCard {
+  @include card;
+  padding: $spacing-lg;
+
+  h3 {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-md;
+  }
+
+  p {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    margin-bottom: $spacing-sm;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: $accent-color;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.hours {
+  line-height: $line-height-relaxed;
+}
+
+.map {
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-md;
+
+  iframe {
+    display: block;
+  }
+}

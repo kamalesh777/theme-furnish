@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "living-room",
+    "name": "Living Room",
+    "description": "Modern furniture for your living space",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+    "productCount": 24
+  },
+  {
+    "id": "cat-2",
+    "slug": "bedroom",
+    "name": "Bedroom",
+    "description": "Comfortable and stylish bedroom furniture",
+    "image": "https://images.unsplash.com/photo-1505693314120-0d443867891c?w=800",
+    "productCount": 18
+  },
+  {
+    "id": "cat-3",
+    "slug": "dining",
+    "name": "Dining",
+    "description": "Elegant dining room furniture",
+    "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800",
+    "productCount": 15
+  },
+  {
+    "id": "cat-4",
+    "slug": "office",
+    "name": "Office",
+    "description": "Functional and modern office furniture",
+    "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800",
+    "productCount": 12
+  },
+  {
+    "id": "cat-5",
+    "slug": "outdoor",
+    "name": "Outdoor",
+    "description": "Durable outdoor furniture for your patio",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800",
+    "productCount": 10
+  },
+  {
+    "id": "cat-6",
+    "slug": "lighting",
+    "name": "Lighting",
+    "description": "Ambient and functional lighting solutions",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800",
+    "productCount": 20
+  }
+]

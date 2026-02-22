@@ -1,0 +1,59 @@
+@use '@/styles/variables' as *;
+
+.modal {
+  :global(.rs-modal-content) {
+    border-radius: $border-radius-lg;
+    padding: 0;
+  }
+
+  :global(.rs-modal-header) {
+    padding: $spacing-lg;
+    border-bottom: 1px solid $border-light;
+
+    :global(.rs-modal-title) {
+      font-family: $font-family-heading;
+      font-size: $font-size-xl;
+      font-weight: $font-weight-semibold;
+    }
+
+    :global(.rs-modal-header-close) {
+      top: $spacing-lg;
+      right: $spacing-lg;
+    }
+  }
+
+  :global(.rs-modal-body) {
+    padding: $spacing-lg;
+  }
+
+  :global(.rs-modal-footer) {
+    padding: $spacing-md $spacing-lg;
+    border-top: 1px solid $border-light;
+  }
+}
+
+.quickViewModal {
+  :global(.rs-modal-content) {
+    border-radius: $border-radius-lg;
+    padding: 0;
+  }
+
+  :global(.rs-modal-body) {
+    padding: $spacing-xl;
+  }
+
+  :global(.rs-modal-header-close) {
+    position: absolute;
+    top: $spacing-md;
+    right: $spacing-md;
+    z-index: 10;
+    background-color: $bg-primary;
+    border-radius: $border-radius-full;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: $shadow-md;
+  }
+}

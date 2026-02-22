@@ -1,0 +1,63 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.mainImage {
+  position: relative;
+  aspect-ratio: 1;
+  background-color: $bg-secondary;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.thumbnails {
+  display: flex;
+  gap: $spacing-sm;
+  overflow-x: auto;
+  padding-bottom: $spacing-sm;
+
+  &::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $bg-secondary;
+    border-radius: 3px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $border-color;
+    border-radius: 3px;
+  }
+}
+
+.thumbnail {
+  position: relative;
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color $transition-fast;
+
+  img {
+    object-fit: cover;
+  }
+
+  &:hover,
+  &.active {
+    border-color: $primary-color;
+  }
+}

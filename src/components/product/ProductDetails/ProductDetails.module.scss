@@ -1,0 +1,170 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.category {
+  font-size: $font-size-sm;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: $text-light;
+}
+
+.name {
+  @include heading-2;
+  margin: 0;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+
+  :global(.rs-rate-character) {
+    color: #ffc107;
+  }
+}
+
+.reviewCount {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+.currentPrice {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  color: $primary-color;
+}
+
+.comparePrice {
+  font-size: $font-size-xl;
+  color: $text-light;
+  text-decoration: line-through;
+}
+
+.shortDescription {
+  font-size: $font-size-base;
+  line-height: $line-height-relaxed;
+  color: $text-secondary;
+  margin: 0;
+}
+
+.availability {
+  display: flex;
+  gap: $spacing-lg;
+  font-size: $font-size-sm;
+}
+
+.inStock {
+  color: $success-color;
+  font-weight: $font-weight-medium;
+}
+
+.outOfStock {
+  color: $error-color;
+  font-weight: $font-weight-medium;
+}
+
+.sku {
+  color: $text-light;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  padding: $spacing-lg 0;
+  border-top: 1px solid $border-light;
+  border-bottom: 1px solid $border-light;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+
+  span {
+    font-weight: $font-weight-medium;
+  }
+
+  :global(.rs-input-number) {
+    width: 120px;
+  }
+}
+
+.tabs {
+  :global(.rs-nav-tabs) {
+    border-bottom: 1px solid $border-light;
+  }
+
+  :global(.rs-nav-item) {
+    font-weight: $font-weight-medium;
+
+    &:global(.rs-nav-item-active) {
+      color: $primary-color;
+    }
+  }
+}
+
+.tabContent {
+  padding: $spacing-lg 0;
+  font-size: $font-size-base;
+  line-height: $line-height-relaxed;
+  color: $text-secondary;
+
+  p {
+    margin-bottom: $spacing-md;
+  }
+
+  h2, h3, h4 {
+    color: $text-primary;
+    margin-top: $spacing-lg;
+    margin-bottom: $spacing-sm;
+  }
+}
+
+.detailsTable {
+  width: 100%;
+  border-collapse: collapse;
+
+  tr {
+    border-bottom: 1px solid $border-light;
+  }
+
+  th, td {
+    padding: $spacing-sm 0;
+    text-align: left;
+  }
+
+  th {
+    width: 40%;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+  }
+
+  td {
+    color: $text-secondary;
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}

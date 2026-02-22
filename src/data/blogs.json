@@ -1,0 +1,158 @@
+[
+  {
+    "id": "blog-1",
+    "slug": "minimalist-living-room-ideas",
+    "title": "10 Minimalist Living Room Ideas for Modern Homes",
+    "excerpt": "Discover how to create a serene and stylish living space with our curated minimalist design tips and furniture recommendations.",
+    "content": "<p>Minimalism isn't just about having less—it's about making room for what matters. A minimalist living room creates a calm, purposeful space where every piece has a reason for being there.</p><h2>1. Start with a Neutral Base</h2><p>Choose a neutral color palette as your foundation. Whites, grays, and warm beiges create a sense of openness and allow your furniture to shine.</p><h2>2. Invest in Quality Seating</h2><p>A well-designed sofa becomes the centerpiece of your minimalist living room. Look for clean lines, quality materials, and timeless design.</p><h2>3. Embrace Negative Space</h2><p>Don't feel the need to fill every corner. Negative space gives the eye a place to rest and makes your room feel larger.</p><h2>4. Choose Multi-functional Furniture</h2><p>Select pieces that serve multiple purposes—a coffee table with hidden storage or nesting tables that can be tucked away.</p><h2>5. Limit Decorative Objects</h2><p>Curate a small collection of meaningful items rather than cluttering surfaces with decor.</p>",
+    "featuredImage": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+    "author": {
+      "id": "author-1",
+      "name": "Sarah Mitchell",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Interior designer with 10+ years of experience in minimalist design"
+    },
+    "category": {
+      "id": "blog-cat-1",
+      "slug": "interior-design",
+      "name": "Interior Design",
+      "postCount": 15
+    },
+    "tags": ["minimalism", "living room", "interior design", "modern"],
+    "publishedAt": "2024-02-15T10:00:00Z",
+    "updatedAt": "2024-02-15T10:00:00Z",
+    "readingTime": 5,
+    "commentCount": 12,
+    "views": 2340
+  },
+  {
+    "id": "blog-2",
+    "slug": "sustainable-furniture-guide",
+    "title": "Your Guide to Sustainable Furniture Shopping",
+    "excerpt": "Learn how to make eco-friendly choices when furnishing your home without compromising on style or quality.",
+    "content": "<p>Sustainable furniture shopping is about making conscious choices that benefit both your home and the planet. Here's how to furnish responsibly.</p><h2>Understanding Sustainable Materials</h2><p>Look for furniture made from FSC-certified wood, reclaimed materials, or rapidly renewable resources like bamboo. These materials have a lower environmental impact.</p><h2>Quality Over Quantity</h2><p>Investing in well-made pieces that last decades is more sustainable than buying cheap furniture that ends up in landfills.</p><h2>Local Manufacturing</h2><p>Furniture made locally has a smaller carbon footprint from transportation and often supports better labor practices.</p><h2>Certifications to Look For</h2><p>GREENGUARD, FSC, and Cradle to Cradle certifications indicate furniture meets strict environmental standards.</p>",
+    "featuredImage": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+    "author": {
+      "id": "author-2",
+      "name": "James Chen",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "bio": "Sustainability consultant and furniture expert"
+    },
+    "category": {
+      "id": "blog-cat-2",
+      "slug": "sustainability",
+      "name": "Sustainability",
+      "postCount": 8
+    },
+    "tags": ["sustainability", "eco-friendly", "furniture", "green living"],
+    "publishedAt": "2024-02-10T09:00:00Z",
+    "updatedAt": "2024-02-12T14:00:00Z",
+    "readingTime": 7,
+    "commentCount": 8,
+    "views": 1890
+  },
+  {
+    "id": "blog-3",
+    "slug": "home-office-setup-tips",
+    "title": "Creating the Perfect Home Office Setup",
+    "excerpt": "Transform any space into a productive home office with these essential tips on furniture, lighting, and organization.",
+    "content": "<p>With remote work becoming the norm, having a well-designed home office is more important than ever. Here's how to create a space that boosts productivity.</p><h2>The Right Desk</h2><p>Consider a standing desk for flexibility. The ability to alternate between sitting and standing can improve focus and reduce fatigue.</p><h2>Ergonomic Seating</h2><p>Invest in a quality office chair with proper lumbar support. Your back will thank you during long work sessions.</p><h2>Optimal Lighting</h2><p>Position your desk near natural light when possible. Supplement with task lighting to reduce eye strain.</p><h2>Cable Management</h2><p>Keep cords organized and out of sight for a cleaner, more focused workspace.</p>",
+    "featuredImage": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800",
+    "author": {
+      "id": "author-1",
+      "name": "Sarah Mitchell",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Interior designer with 10+ years of experience in minimalist design"
+    },
+    "category": {
+      "id": "blog-cat-3",
+      "slug": "workspace",
+      "name": "Workspace",
+      "postCount": 10
+    },
+    "tags": ["home office", "productivity", "remote work", "ergonomics"],
+    "publishedAt": "2024-02-05T11:00:00Z",
+    "updatedAt": "2024-02-05T11:00:00Z",
+    "readingTime": 6,
+    "commentCount": 15,
+    "views": 3120
+  },
+  {
+    "id": "blog-4",
+    "slug": "bedroom-design-trends-2024",
+    "title": "Bedroom Design Trends to Watch in 2024",
+    "excerpt": "From organic textures to bold headboards, discover the top bedroom trends that will define interior design this year.",
+    "content": "<p>The bedroom is becoming more than just a place to sleep—it's a sanctuary for rest and rejuvenation. Here are the trends shaping bedroom design.</p><h2>Organic Textures</h2><p>Natural materials like linen, wool, and raw wood are dominating bedroom design, bringing warmth and comfort.</p><h2>Statement Headboards</h2><p>Upholstered headboards in rich fabrics or unique shapes are becoming focal points.</p><h2>Warm Color Palettes</h2><p>Cool grays are giving way to warm earth tones—terracotta, sage, and warm whites.</p><h2>Integrated Lighting</h2><p>Built-in bedside lighting and ambient fixtures create a layered lighting scheme.</p>",
+    "featuredImage": "https://images.unsplash.com/photo-1505693314120-0d443867891c?w=800",
+    "author": {
+      "id": "author-3",
+      "name": "Emma Rodriguez",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "bio": "Trend forecaster and design journalist"
+    },
+    "category": {
+      "id": "blog-cat-1",
+      "slug": "interior-design",
+      "name": "Interior Design",
+      "postCount": 15
+    },
+    "tags": ["bedroom", "trends", "2024", "interior design"],
+    "publishedAt": "2024-01-28T10:00:00Z",
+    "updatedAt": "2024-01-28T10:00:00Z",
+    "readingTime": 4,
+    "commentCount": 20,
+    "views": 4560
+  },
+  {
+    "id": "blog-5",
+    "slug": "furniture-care-maintenance",
+    "title": "How to Care for Your Furniture Investment",
+    "excerpt": "Protect your furniture investment with these expert tips on cleaning, maintenance, and preservation.",
+    "content": "<p>Quality furniture can last generations with proper care. Here's how to keep your pieces looking their best.</p><h2>Wood Furniture</h2><p>Dust regularly with a soft cloth. Use appropriate polishes sparingly. Keep away from direct sunlight and heat sources.</p><h2>Leather Care</h2><p>Condition leather every 6-12 months. Clean spills immediately. Keep away from direct sunlight to prevent fading.</p><h2>Upholstery</h2><p>Vacuum regularly. Rotate cushions to ensure even wear. Address stains promptly with appropriate cleaners.</p><h2>Metal Furniture</h2><p>Wipe with a damp cloth. Use metal polish for brass or copper. Apply protective wax to outdoor metal pieces.</p>",
+    "featuredImage": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800",
+    "author": {
+      "id": "author-2",
+      "name": "James Chen",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "bio": "Sustainability consultant and furniture expert"
+    },
+    "category": {
+      "id": "blog-cat-4",
+      "slug": "tips-tricks",
+      "name": "Tips & Tricks",
+      "postCount": 12
+    },
+    "tags": ["furniture care", "maintenance", "tips", "cleaning"],
+    "publishedAt": "2024-01-20T09:00:00Z",
+    "updatedAt": "2024-01-22T11:00:00Z",
+    "readingTime": 5,
+    "commentCount": 7,
+    "views": 1560
+  },
+  {
+    "id": "blog-6",
+    "slug": "small-space-solutions",
+    "title": "Smart Furniture Solutions for Small Spaces",
+    "excerpt": "Maximize your small living space with clever furniture choices and space-saving design strategies.",
+    "content": "<p>Living in a small space doesn't mean sacrificing style or function. Here's how to make every square foot count.</p><h2>Multi-functional Furniture</h2><p>Look for pieces that serve double duty—storage ottomans, Murphy beds, and expandable dining tables.</p><h2>Vertical Storage</h2><p>Use wall space for shelving and storage. Tall, narrow bookcases maximize storage without taking floor space.</p><h2>Light Colors</h2><p>Light colors make spaces feel larger. Use a neutral palette and add color with accessories.</p><h2>Mirrors</h2><p>Strategic mirror placement can double the perceived size of a room.</p>",
+    "featuredImage": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800",
+    "author": {
+      "id": "author-1",
+      "name": "Sarah Mitchell",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Interior designer with 10+ years of experience in minimalist design"
+    },
+    "category": {
+      "id": "blog-cat-1",
+      "slug": "interior-design",
+      "name": "Interior Design",
+      "postCount": 15
+    },
+    "tags": ["small spaces", "apartment", "organization", "furniture"],
+    "publishedAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z",
+    "readingTime": 6,
+    "commentCount": 18,
+    "views": 2890
+  }
+]

@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { Grid, Row, Col } from 'rsuite';
 import Breadcrumb from '@/components/common/Breadcrumb';
 import ProductGallery from '@/components/product/ProductGallery';
 import ProductDetails from '@/components/product/ProductDetails';
@@ -74,14 +75,18 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
       <div className={styles.page}>
         <div className="container">
-          <div className={styles.productLayout}>
-            <div className={styles.gallery}>
-              <ProductGallery images={product.images} productName={product.name} />
-            </div>
-            <div className={styles.details}>
-              <ProductDetails product={product} />
-            </div>
-          </div>
+          <Grid fluid>
+            <Row gutter={48}>
+              <Col xs={24} lg={12}>
+                <div className={styles.gallery}>
+                  <ProductGallery images={product.images} productName={product.name} />
+                </div>
+              </Col>
+              <Col xs={24} lg={12}>
+                <ProductDetails product={product} />
+              </Col>
+            </Row>
+          </Grid>
         </div>
       </div>
 

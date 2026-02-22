@@ -21,17 +21,6 @@
   }
 }
 
-.layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-2xl;
-  margin-bottom: $spacing-2xl;
-
-  @include lg {
-    grid-template-columns: 2fr 1fr;
-  }
-}
-
 .formSection {
   h2 {
     @include heading-3;
@@ -50,20 +39,15 @@
   }
 }
 
-.formRow {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-md;
-
-  @include md {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
 .infoSection {
   display: flex;
   flex-direction: column;
   gap: $spacing-lg;
+  margin-top: $spacing-xl;
+
+  @include lg {
+    margin-top: 0;
+  }
 }
 
 .infoCard {
@@ -104,6 +88,7 @@
   border-radius: $border-radius-lg;
   overflow: hidden;
   box-shadow: $shadow-md;
+  margin-top: $spacing-2xl;
 
   iframe {
     display: block;

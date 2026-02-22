@@ -29,20 +29,6 @@
   }
 }
 
-.layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-2xl;
-
-  @include lg {
-    grid-template-columns: 1fr 400px;
-  }
-}
-
-.formSection {
-  // Takes natural width
-}
-
 .stepContent {
   h2 {
     @include heading-3;
@@ -56,22 +42,6 @@
   :global(.rs-form-control-label) {
     font-weight: $font-weight-medium;
     margin-bottom: $spacing-xs;
-  }
-}
-
-.formRow {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-md;
-
-  @include md {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  &:has(:nth-child(3)) {
-    @include md {
-      grid-template-columns: repeat(3, 1fr);
-    }
   }
 }
 
@@ -153,10 +123,6 @@
 .orderItemPrice {
   font-weight: $font-weight-semibold;
   color: $text-primary;
-}
-
-.summaryTotals {
-  // Contains summary rows
 }
 
 .summaryRow {

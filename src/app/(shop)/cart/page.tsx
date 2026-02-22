@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Button, InputNumber, Message, toaster } from 'rsuite';
+import { Button, InputNumber, Message, toaster, Grid, Row, Col } from 'rsuite';
 import Breadcrumb from '@/components/common/Breadcrumb';
 import { useCart } from '@/hooks/useCart';
 import { formatPrice } from '@/config/site.config';
@@ -65,97 +65,101 @@ export default function CartPage() {
         <div className="container">
           <h1 className={styles.title}>Shopping Cart</h1>
 
-          <div className={styles.layout}>
-            <div className={styles.cartItems}>
-              <div className={styles.cartHeader}>
-                <span className={styles.headerProduct}>Product</span>
-                <span className={styles.headerPrice}>Price</span>
-                <span className={styles.headerQuantity}>Quantity</span>
-                <span className={styles.headerTotal}>Total</span>
-                <span className={styles.headerAction}></span>
-              </div>
-
-              {items.map((item) => (
-                <div key={item.productId} className={styles.cartItem}>
-                  <div className={styles.itemProduct}>
-                    <Link href={`/products/${item.slug}`} className={styles.itemImage}>
-                      <Image
-                        src={item.image}
-                        alt={item.name}
-                        fill
-                        sizes="100px"
-                      />
-                    </Link>
-                    <div className={styles.itemInfo}>
-                      <Link href={`/products/${item.slug}`} className={styles.itemName}>
-                        {item.name}
-                      </Link>
-                    </div>
-                  </div>
-                  <div className={styles.itemPrice}>{formatPrice(item.price)}</div>
-                  <div className={styles.itemQuantity}>
-                    <InputNumber
-                      value={item.quantity}
-                      onChange={(value) => handleQuantityChange(item.productId, Number(value))}
-                      min={1}
-                      max={10}
-                      size="sm"
-                    />
-                  </div>
-                  <div className={styles.itemTotal}>
-                    {formatPrice(item.price * item.quantity)}
-                  </div>
-                  <button
-                    className={styles.removeBtn}
-                    onClick={() => handleRemoveItem(item.productId, item.name)}
-                    aria-label="Remove item"
-                  >
-                    <CloseIcon />
-                  </button>
+          <Grid fluid>
+            <Row gutter={48}>
+              <Col xs={24} lg={16}>
+                <div className={styles.cartHeader}>
+                  <span>Product</span>
+                  <span>Price</span>
+                  <span>Quantity</span>
+                  <span>Total</span>
+                  <span></span>
                 </div>
-              ))}
 
-              <div className={styles.cartActions}>
-                <Button appearance="ghost" as={Link} href="/products">
-                  Continue Shopping
-                </Button>
-                <Button appearance="subtle" onClick={clearCart}>
-                  Clear Cart
-                </Button>
-              </div>
-            </div>
+                {items.map((item) => (
+                  <div key={item.productId} className={styles.cartItem}>
+                    <div className={styles.itemProduct}>
+                      <Link href={`/products/${item.slug}`} className={styles.itemImage}>
+                        <Image
+                          src={item.image}
+                          alt={item.name}
+                          fill
+                          sizes="100px"
+                        />
+                      </Link>
+                      <div className={styles.itemInfo}>
+                        <Link href={`/products/${item.slug}`} className={styles.itemName}>
+                          {item.name}
+                        </Link>
+                      </div>
+                    </div>
+                    <div className={styles.itemPrice}>{formatPrice(item.price)}</div>
+                    <div className={styles.itemQuantity}>
+                      <InputNumber
+                        value={item.quantity}
+                        onChange={(value) => handleQuantityChange(item.productId, Number(value))}
+                        min={1}
+                        max={10}
+                        size="sm"
+                      />
+                    </div>
+                    <div className={styles.itemTotal}>
+                      {formatPrice(item.price * item.quantity)}
+                    </div>
+                    <button
+                      className={styles.removeBtn}
+                      onClick={() => handleRemoveItem(item.productId, item.name)}
+                      aria-label="Remove item"
+                    >
+                      <CloseIcon />
+                    </button>
+                  </div>
+                ))}
 
-            <div className={styles.cartSummary}>
-              <h3>Order Summary</h3>
-              <div className={styles.summaryRow}>
-                <span>Subtotal</span>
-                <span>{formatPrice(subtotal)}</span>
-              </div>
-              <div className={styles.summaryRow}>
-                <span>Shipping</span>
-                <span>{shipping === 0 ? 'Free' : formatPrice(shipping)}</span>
-              </div>
-              <div className={styles.summaryRow}>
-                <span>Tax</span>
-                <span>{formatPrice(tax)}</span>
-              </div>
-              <div className={`${styles.summaryRow} ${styles.total}`}>
-                <span>Total</span>
-                <span>{formatPrice(total)}</span>
-              </div>
-              {shipping > 0 && (
-                <p className={styles.freeShipping}>
-                  Add {formatPrice(100 - subtotal)} more for free shipping!
-                </p>
-              )}
-              <Button appearance="primary" size="lg" block as={Link} href="/checkout">
-                Proceed to Checkout
-              </Button>
-              <p className={styles.secureCheckout}>
-                <LockIcon /> Secure checkout
-              </p>
-            </div>
-          </div>
+                <div className={styles.cartActions}>
+                  <Button appearance="ghost" as={Link} href="/products">
+                    Continue Shopping
+                  </Button>
+                  <Button appearance="subtle" onClick={clearCart}>
+                    Clear Cart
+                  </Button>
+                </div>
+              </Col>
+
+              <Col xs={24} lg={8}>
+                <div className={styles.cartSummary}>
+                  <h3>Order Summary</h3>
+                  <div className={styles.summaryRow}>
+                    <span>Subtotal</span>
+                    <span>{formatPrice(subtotal)}</span>
+                  </div>
+                  <div className={styles.summaryRow}>
+                    <span>Shipping</span>
+                    <span>{shipping === 0 ? 'Free' : formatPrice(shipping)}</span>
+                  </div>
+                  <div className={styles.summaryRow}>
+                    <span>Tax</span>
+                    <span>{formatPrice(tax)}</span>
+                  </div>
+                  <div className={`${styles.summaryRow} ${styles.total}`}>
+                    <span>Total</span>
+                    <span>{formatPrice(total)}</span>
+                  </div>
+                  {shipping > 0 && (
+                    <p className={styles.freeShipping}>
+                      Add {formatPrice(100 - subtotal)} more for free shipping!
+                    </p>
+                  )}
+                  <Button appearance="primary" size="lg" block as={Link} href="/checkout">
+                    Proceed to Checkout
+                  </Button>
+                  <p className={styles.secureCheckout}>
+                    <LockIcon /> Secure checkout
+                  </p>
+                </div>
+              </Col>
+            </Row>
+          </Grid>
         </div>
       </div>
     </>

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { Grid, Row, Col } from 'rsuite';
 import { Category } from '@/types/product';
 import styles from './CategoryGrid.module.scss';
 
@@ -22,33 +23,36 @@ export default function CategoryGrid({
           {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
         </div>
 
-        <div className={styles.grid}>
-          {categories.map((category) => (
-            <Link
-              key={category.id}
-              href={`/products?category=${category.slug}`}
-              className={styles.card}
-            >
-              <div className={styles.imageWrapper}>
-                {category.image && (
-                  <Image
-                    src={category.image}
-                    alt={category.name}
-                    fill
-                    sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 33vw"
-                  />
-                )}
-                <div className={styles.overlay} />
-              </div>
-              <div className={styles.content}>
-                <h3 className={styles.categoryName}>{category.name}</h3>
-                <span className={styles.productCount}>
-                  {category.productCount} Products
-                </span>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <Grid fluid>
+          <Row gutter={16}>
+            {categories.map((category) => (
+              <Col key={category.id} xs={24} sm={12} md={8} lg={4}>
+                <Link
+                  href={`/products?category=${category.slug}`}
+                  className={styles.card}
+                >
+                  <div className={styles.imageWrapper}>
+                    {category.image && (
+                      <Image
+                        src={category.image}
+                        alt={category.name}
+                        fill
+                        sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 33vw"
+                      />
+                    )}
+                    <div className={styles.overlay} />
+                  </div>
+                  <div className={styles.content}>
+                    <h3 className={styles.categoryName}>{category.name}</h3>
+                    <span className={styles.productCount}>
+                      {category.productCount} Products
+                    </span>
+                  </div>
+                </Link>
+              </Col>
+            ))}
+          </Row>
+        </Grid>
       </div>
     </section>
   );

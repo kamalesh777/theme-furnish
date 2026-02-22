@@ -30,20 +30,6 @@
   }
 }
 
-.layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-2xl;
-
-  @include lg {
-    grid-template-columns: 1fr 380px;
-  }
-}
-
-.cartItems {
-  // Takes natural width
-}
-
 .cartHeader {
   display: none;
   padding: $spacing-md 0;
@@ -60,14 +46,6 @@
     gap: $spacing-md;
     align-items: center;
   }
-}
-
-.headerProduct,
-.headerPrice,
-.headerQuantity,
-.headerTotal,
-.headerAction {
-  // Grid children
 }
 
 .cartItem {

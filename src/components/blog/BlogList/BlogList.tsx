@@ -1,3 +1,4 @@
+import { Grid, Row, Col } from 'rsuite';
 import BlogCard from '../BlogCard';
 import { BlogPost } from '@/types/blog';
 import styles from './BlogList.module.scss';
@@ -16,10 +17,14 @@ export default function BlogList({ posts }: BlogListProps) {
   }
 
   return (
-    <div className={styles.grid}>
-      {posts.map((post) => (
-        <BlogCard key={post.id} post={post} />
-      ))}
-    </div>
+    <Grid fluid>
+      <Row gutter={24}>
+        {posts.map((post) => (
+          <Col key={post.id} xs={24} md={12} lg={8}>
+            <BlogCard post={post} />
+          </Col>
+        ))}
+      </Row>
+    </Grid>
   );
 }

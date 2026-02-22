@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Tag } from 'rsuite';
+import { Tag, Grid, Row, Col } from 'rsuite';
 import Breadcrumb from '@/components/common/Breadcrumb';
 import BlogCard from '@/components/blog/BlogCard';
 import { generateSEO, generateBlogSchema } from '@/components/common/SEO';
@@ -129,11 +129,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <section className={styles.relatedSection}>
           <div className="container">
             <h2 className={styles.relatedTitle}>Related Posts</h2>
-            <div className={styles.relatedGrid}>
-              {relatedPosts.map((relatedPost) => (
-                <BlogCard key={relatedPost.id} post={relatedPost} />
-              ))}
-            </div>
+            <Grid fluid>
+              <Row gutter={24}>
+                {relatedPosts.map((relatedPost) => (
+                  <Col key={relatedPost.id} xs={24} md={12} lg={8}>
+                    <BlogCard post={relatedPost} />
+                  </Col>
+                ))}
+              </Row>
+            </Grid>
           </div>
         </section>
       )}

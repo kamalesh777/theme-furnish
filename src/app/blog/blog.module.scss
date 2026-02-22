@@ -22,24 +22,15 @@
   }
 }
 
-.layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-2xl;
-
-  @include lg {
-    grid-template-columns: 1fr 300px;
-  }
-}
-
-.main {
-  // Takes natural width
-}
-
 .sidebar {
   display: flex;
   flex-direction: column;
   gap: $spacing-xl;
+  margin-top: $spacing-xl;
+
+  @include lg {
+    margin-top: 0;
+  }
 }
 
 .widget {

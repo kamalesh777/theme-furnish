@@ -11,21 +11,6 @@
   margin-bottom: $spacing-2xl;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-md;
-
-  @include md {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include lg {
-    grid-template-columns: 2fr 1fr 1fr;
-    grid-template-rows: repeat(2, 1fr);
-  }
-}
-
 .card {
   position: relative;
   display: block;
@@ -33,10 +18,13 @@
   overflow: hidden;
   border-radius: $border-radius-lg;
   min-height: 250px;
+  margin-bottom: $spacing-md;
 
   &.featured {
+    min-height: 100%;
+
     @include lg {
-      grid-row: span 2;
+      min-height: 520px;
     }
   }
 

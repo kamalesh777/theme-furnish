@@ -44,9 +44,7 @@
 }
 
 .formRow {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: $spacing-md;
+  @include grid(2, $spacing-md);
 }
 
 .terms {

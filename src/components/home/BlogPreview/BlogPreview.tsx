@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Button } from 'rsuite';
+import { Button, Grid, Row, Col } from 'rsuite';
 import BlogCard from '@/components/blog/BlogCard';
 import { BlogPost } from '@/types/blog';
 import styles from './BlogPreview.module.scss';
@@ -28,11 +28,15 @@ export default function BlogPreview({
           </Button>
         </div>
 
-        <div className={styles.grid}>
-          {posts.slice(0, 3).map((post) => (
-            <BlogCard key={post.id} post={post} />
-          ))}
-        </div>
+        <Grid fluid>
+          <Row gutter={24}>
+            {posts.slice(0, 3).map((post) => (
+              <Col key={post.id} xs={24} md={12} lg={8}>
+                <BlogCard post={post} />
+              </Col>
+            ))}
+          </Row>
+        </Grid>
       </div>
     </section>
   );

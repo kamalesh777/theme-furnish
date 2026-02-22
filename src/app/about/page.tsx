@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
-import { Button } from 'rsuite';
+import { Button, Grid, Row, Col } from 'rsuite';
 import Link from 'next/link';
 import Breadcrumb from '@/components/common/Breadcrumb';
 import { generateSEO } from '@/components/common/SEO';
@@ -85,49 +85,59 @@ export default function AboutPage() {
 
       <section className={styles.story}>
         <div className="container">
-          <div className={styles.storyGrid}>
-            <div className={styles.storyContent}>
-              <h2>Our Story</h2>
-              <p>
-                Furnish began with a simple idea: create furniture that combines exceptional quality
-                with modern design, all at accessible prices. Our founder, Sarah Mitchell, spent
-                years in the furniture industry before deciding to build something different.
-              </p>
-              <p>
-                Today, we work directly with skilled craftspeople around the world to bring you
-                pieces that are built to last. Each item in our collection is designed in-house
-                and made with sustainably sourced materials.
-              </p>
-              <p>
-                What started in a small Brooklyn workshop has grown into a beloved brand serving
-                customers across the country. But our mission remains the same: to help you create
-                a home you love.
-              </p>
-            </div>
-            <div className={styles.storyImage}>
-              <Image
-                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800"
-                alt="Furnish showroom"
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
-            </div>
-          </div>
+          <Grid fluid>
+            <Row gutter={48} className={styles.storyRow}>
+              <Col xs={24} lg={12}>
+                <div className={styles.storyContent}>
+                  <h2>Our Story</h2>
+                  <p>
+                    Furnish began with a simple idea: create furniture that combines exceptional quality
+                    with modern design, all at accessible prices. Our founder, Sarah Mitchell, spent
+                    years in the furniture industry before deciding to build something different.
+                  </p>
+                  <p>
+                    Today, we work directly with skilled craftspeople around the world to bring you
+                    pieces that are built to last. Each item in our collection is designed in-house
+                    and made with sustainably sourced materials.
+                  </p>
+                  <p>
+                    What started in a small Brooklyn workshop has grown into a beloved brand serving
+                    customers across the country. But our mission remains the same: to help you create
+                    a home you love.
+                  </p>
+                </div>
+              </Col>
+              <Col xs={24} lg={12}>
+                <div className={styles.storyImage}>
+                  <Image
+                    src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800"
+                    alt="Furnish showroom"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
+                </div>
+              </Col>
+            </Row>
+          </Grid>
         </div>
       </section>
 
       <section className={styles.values}>
         <div className="container">
           <h2>Our Values</h2>
-          <div className={styles.valuesGrid}>
-            {values.map((value) => (
-              <div key={value.title} className={styles.valueCard}>
-                <span className={styles.valueIcon}>{value.icon}</span>
-                <h3>{value.title}</h3>
-                <p>{value.description}</p>
-              </div>
-            ))}
-          </div>
+          <Grid fluid>
+            <Row gutter={24}>
+              {values.map((value) => (
+                <Col key={value.title} xs={24} sm={12} lg={6}>
+                  <div className={styles.valueCard}>
+                    <span className={styles.valueIcon}>{value.icon}</span>
+                    <h3>{value.title}</h3>
+                    <p>{value.description}</p>
+                  </div>
+                </Col>
+              ))}
+            </Row>
+          </Grid>
         </div>
       </section>
 
@@ -137,25 +147,29 @@ export default function AboutPage() {
           <p className={styles.teamIntro}>
             The passionate people behind Furnish who work tirelessly to bring you the best.
           </p>
-          <div className={styles.teamGrid}>
-            {teamMembers.map((member) => (
-              <div key={member.id} className={styles.teamCard}>
-                <div className={styles.teamImage}>
-                  <Image
-                    src={member.image}
-                    alt={member.name}
-                    fill
-                    sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 25vw"
-                  />
-                </div>
-                <div className={styles.teamInfo}>
-                  <h3>{member.name}</h3>
-                  <span className={styles.teamRole}>{member.role}</span>
-                  <p>{member.bio}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <Grid fluid>
+            <Row gutter={24}>
+              {teamMembers.map((member) => (
+                <Col key={member.id} xs={24} sm={12} lg={6}>
+                  <div className={styles.teamCard}>
+                    <div className={styles.teamImage}>
+                      <Image
+                        src={member.image}
+                        alt={member.name}
+                        fill
+                        sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 25vw"
+                      />
+                    </div>
+                    <div className={styles.teamInfo}>
+                      <h3>{member.name}</h3>
+                      <span className={styles.teamRole}>{member.role}</span>
+                      <p>{member.bio}</p>
+                    </div>
+                  </div>
+                </Col>
+              ))}
+            </Row>
+          </Grid>
         </div>
       </section>
 

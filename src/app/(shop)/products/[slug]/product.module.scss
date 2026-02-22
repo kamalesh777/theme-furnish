@@ -5,23 +5,13 @@
   @include section-padding;
 }
 
-.productLayout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-2xl;
-
-  @include lg {
-    grid-template-columns: 1fr 1fr;
-    gap: $spacing-3xl;
-  }
-}
-
 .gallery {
   position: sticky;
   top: 120px;
   align-self: start;
-}
+  margin-bottom: $spacing-xl;
 
-.details {
-  // Takes natural height
+  @include lg {
+    margin-bottom: 0;
+  }
 }

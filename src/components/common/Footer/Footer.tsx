@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Input, InputGroup, Button } from 'rsuite';
+import { Input, InputGroup, Button, Grid, Row, Col } from 'rsuite';
 import { siteConfig, footerSections } from '@/config/site.config';
 import styles from './Footer.module.scss';
 
@@ -10,61 +10,69 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.mainFooter}>
         <div className="container">
-          <div className={styles.footerGrid}>
-            {/* Brand Column */}
-            <div className={styles.brandColumn}>
-              <Link href="/" className={styles.logo}>
-                {siteConfig.name}
-              </Link>
-              <p className={styles.description}>{siteConfig.description}</p>
-              <div className={styles.socialLinks}>
-                {siteConfig.socialLinks.map((social) => (
-                  <a
-                    key={social.platform}
-                    href={social.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={styles.socialLink}
-                    aria-label={social.platform}
-                  >
-                    <SocialIcon platform={social.platform} />
-                  </a>
-                ))}
-              </div>
-            </div>
+          <Grid fluid>
+            <Row gutter={24}>
+              {/* Brand Column */}
+              <Col xs={24} md={12} lg={6}>
+                <div className={styles.brandColumn}>
+                  <Link href="/" className={styles.logo}>
+                    {siteConfig.name}
+                  </Link>
+                  <p className={styles.description}>{siteConfig.description}</p>
+                  <div className={styles.socialLinks}>
+                    {siteConfig.socialLinks.map((social) => (
+                      <a
+                        key={social.platform}
+                        href={social.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.socialLink}
+                        aria-label={social.platform}
+                      >
+                        <SocialIcon platform={social.platform} />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </Col>
 
-            {/* Link Columns */}
-            {footerSections.map((section) => (
-              <div key={section.title} className={styles.linkColumn}>
-                <h4 className={styles.columnTitle}>{section.title}</h4>
-                <ul className={styles.linkList}>
-                  {section.links.map((link) => (
-                    <li key={link.label}>
-                      <Link href={link.href} className={styles.footerLink}>
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+              {/* Link Columns */}
+              {footerSections.map((section) => (
+                <Col key={section.title} xs={12} md={6} lg={3}>
+                  <div className={styles.linkColumn}>
+                    <h4 className={styles.columnTitle}>{section.title}</h4>
+                    <ul className={styles.linkList}>
+                      {section.links.map((link) => (
+                        <li key={link.label}>
+                          <Link href={link.href} className={styles.footerLink}>
+                            {link.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </Col>
+              ))}
 
-            {/* Newsletter Column */}
-            <div className={styles.newsletterColumn}>
-              <h4 className={styles.columnTitle}>Stay Updated</h4>
-              <p className={styles.newsletterText}>
-                Subscribe to our newsletter for the latest updates and exclusive offers.
-              </p>
-              <form className={styles.newsletterForm}>
-                <InputGroup inside>
-                  <Input placeholder="Enter your email" />
-                  <InputGroup.Button>
-                    <ArrowIcon />
-                  </InputGroup.Button>
-                </InputGroup>
-              </form>
-            </div>
-          </div>
+              {/* Newsletter Column */}
+              <Col xs={24} md={12} lg={6}>
+                <div className={styles.newsletterColumn}>
+                  <h4 className={styles.columnTitle}>Stay Updated</h4>
+                  <p className={styles.newsletterText}>
+                    Subscribe to our newsletter for the latest updates and exclusive offers.
+                  </p>
+                  <form className={styles.newsletterForm}>
+                    <InputGroup inside>
+                      <Input placeholder="Enter your email" />
+                      <InputGroup.Button>
+                        <ArrowIcon />
+                      </InputGroup.Button>
+                    </InputGroup>
+                  </form>
+                </div>
+              </Col>
+            </Row>
+          </Grid>
         </div>
       </div>
 

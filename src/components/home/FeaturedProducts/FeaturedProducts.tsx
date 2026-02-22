@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Button } from 'rsuite';
+import { Button, Grid, Row, Col } from 'rsuite';
 import ProductCard from '@/components/product/ProductCard';
 import Slider from '@/components/ui/Slider';
 import { Product } from '@/types/product';
@@ -60,6 +60,9 @@ export default function FeaturedProducts({
     );
   }
 
+  // Column configuration: 3 columns = 8 (24/3), 4 columns = 6 (24/4)
+  const colSize = columns === 3 ? 8 : 6;
+
   return (
     <section className={styles.section}>
       <div className="container">
@@ -75,11 +78,15 @@ export default function FeaturedProducts({
           )}
         </div>
 
-        <div className={`${styles.grid} ${styles[`columns${columns}`]}`}>
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <Grid fluid>
+          <Row gutter={24}>
+            {products.map((product) => (
+              <Col key={product.id} xs={24} sm={12} lg={colSize}>
+                <ProductCard product={product} />
+              </Col>
+            ))}
+          </Row>
+        </Grid>
       </div>
     </section>
   );

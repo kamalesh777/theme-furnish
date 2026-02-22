@@ -173,16 +173,3 @@
   margin-bottom: $spacing-xl;
 }
 
-.relatedGrid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-lg;
-
-  @include md {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include lg {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}

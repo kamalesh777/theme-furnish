@@ -9,24 +9,11 @@
   padding: $spacing-3xl 0;
 }
 
-.footerGrid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: $spacing-2xl;
-
-  @include md {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include lg {
-    grid-template-columns: 2fr repeat(4, 1fr) 1.5fr;
-    gap: $spacing-xl;
-  }
-}
-
 .brandColumn {
+  margin-bottom: $spacing-xl;
+
   @include lg {
-    grid-column: span 1;
+    margin-bottom: 0;
   }
 }
 
@@ -68,11 +55,10 @@
 }
 
 .linkColumn {
-  @include md {
-    &:nth-child(3),
-    &:nth-child(4) {
-      grid-column: span 1;
-    }
+  margin-bottom: $spacing-xl;
+
+  @include lg {
+    margin-bottom: 0;
   }
 }
 
@@ -104,12 +90,10 @@
 }
 
 .newsletterColumn {
-  @include md {
-    grid-column: span 2;
-  }
+  margin-bottom: $spacing-xl;
 
   @include lg {
-    grid-column: span 1;
+    margin-bottom: 0;
   }
 }
 

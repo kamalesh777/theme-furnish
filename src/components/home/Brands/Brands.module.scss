@@ -12,26 +12,13 @@
   margin-bottom: $spacing-2xl;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: $spacing-md;
-
-  @include sm {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  @include md {
-    grid-template-columns: repeat(6, 1fr);
-  }
-}
-
 .brand {
   @include flex-center;
   padding: $spacing-lg;
   background-color: $bg-primary;
   border-radius: $border-radius-md;
   min-height: 80px;
+  margin-bottom: $spacing-md;
   transition: all $transition-normal;
 
   &:hover {
